@@ -1,0 +1,590 @@
+2026-03-02 19:20:10,216 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 19:20:10,217 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 19:20:12,756 [INFO] Client connected: 127.0.0.1:54933 name=local role=controller
+2026-03-02 19:21:18,853 [INFO] Client disconnected (127.0.0.1:54933): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 19:23:36,752 [INFO] Shutting down...
+2026-03-02 19:23:50,988 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 19:23:50,990 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 19:23:53,647 [INFO] Client connected: 127.0.0.1:56523 name=local role=controller
+2026-03-02 19:25:44,841 [INFO] Client disconnected (127.0.0.1:56523): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 19:26:06,988 [INFO] Shutting down...
+2026-03-02 19:27:34,132 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 19:27:34,133 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 19:27:37,176 [INFO] Client connected: 127.0.0.1:65516 name=local role=controller
+2026-03-02 19:28:48,822 [INFO] Client disconnected (127.0.0.1:65516): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 19:28:52,446 [INFO] Shutting down...
+2026-03-02 19:48:13,744 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 19:48:13,745 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 19:48:15,837 [INFO] Client connected: 127.0.0.1:53024 name=local role=controller
+2026-03-02 19:49:26,567 [INFO] Client disconnected (127.0.0.1:53024): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 19:55:44,363 [INFO] Shutting down...
+2026-03-02 20:23:21,935 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 20:23:21,937 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 20:23:24,420 [INFO] Client connected: 127.0.0.1:51714 name=local role=controller
+2026-03-02 20:24:07,585 [INFO] Client disconnected (127.0.0.1:51714): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 21:20:31,930 [INFO] Shutting down...
+2026-03-02 21:20:35,993 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 21:20:35,995 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 21:20:39,624 [INFO] Client connected: 127.0.0.1:57358 name=local role=controller
+2026-03-02 21:21:28,448 [INFO] Client disconnected (127.0.0.1:57358): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 21:28:41,328 [INFO] Shutting down...
+2026-03-02 21:29:51,912 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 21:29:51,914 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 21:29:54,398 [INFO] Client connected: 127.0.0.1:53047 name=local role=controller
+2026-03-02 21:31:59,078 [INFO] Client disconnected (127.0.0.1:53047): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 21:35:45,332 [INFO] Shutting down...
+2026-03-02 21:35:47,765 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 21:35:47,766 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 21:35:51,030 [INFO] Client connected: 127.0.0.1:56926 name=local role=controller
+2026-03-02 21:37:35,910 [INFO] Client disconnected (127.0.0.1:56926): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 21:39:46,362 [INFO] Shutting down...
+2026-03-02 21:39:48,150 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 21:39:48,152 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 21:39:50,963 [INFO] Client connected: 127.0.0.1:58918 name=local role=controller
+2026-03-02 21:41:39,812 [INFO] Client disconnected (127.0.0.1:58918): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 21:46:43,627 [INFO] Shutting down...
+2026-03-02 21:47:00,269 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 21:47:00,270 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 21:47:02,745 [INFO] Client connected: 127.0.0.1:61595 name=local role=controller
+2026-03-02 21:48:46,798 [INFO] Client disconnected (127.0.0.1:61595): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 21:52:57,148 [INFO] Shutting down...
+2026-03-02 21:52:59,166 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 21:52:59,167 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 21:53:01,414 [INFO] Client connected: 127.0.0.1:54309 name=local role=controller
+2026-03-02 21:53:36,999 [INFO] Client disconnected (127.0.0.1:54309): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 21:53:49,316 [INFO] Shutting down...
+2026-03-02 21:54:01,643 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 21:54:01,644 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 21:54:03,647 [INFO] Client connected: 127.0.0.1:51746 name=local role=controller
+2026-03-02 21:54:44,321 [INFO] Client disconnected (127.0.0.1:51746): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 22:00:57,977 [INFO] Shutting down...
+2026-03-02 22:01:15,934 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 22:01:15,935 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 22:01:19,383 [INFO] Client connected: 127.0.0.1:50649 name=local role=controller
+2026-03-02 22:02:47,213 [INFO] Client disconnected (127.0.0.1:50649): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 22:05:13,410 [INFO] Shutting down...
+2026-03-02 22:05:15,880 [WARNING] Level JSON not found (assets/levels/level1.json). Using DEFAULT_LEVEL.
+2026-03-02 22:05:15,885 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 22:05:40,356 [INFO] Client connected: 127.0.0.1:49176 name=local role=controller
+2026-03-02 22:06:29,888 [INFO] Client disconnected (127.0.0.1:49176): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 22:34:23,584 [INFO] Shutting down...
+2026-03-02 22:34:28,129 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-02 22:34:28,130 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=False)
+2026-03-02 22:34:28,131 [WARNING] Failed to load level: [Errno 2] No such file or directory: 'C:\\Users\\shaar\\PycharmProjects\\FinalProjectCyber\\assets\\levels\\level1.json'. Using DEFAULT_LEVEL.
+2026-03-02 22:34:28,133 [INFO] Server listening on 0.0.0.0:5555
+2026-03-02 22:34:31,624 [INFO] Client connected: 127.0.0.1:61732 name=local role=controller
+2026-03-02 22:35:57,305 [INFO] Client disconnected (127.0.0.1:61732): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-02 22:36:05,926 [INFO] Shutting down...
+2026-03-03 00:06:32,260 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 00:06:32,262 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=False)
+2026-03-03 00:06:32,262 [WARNING] Failed to load level: [Errno 2] No such file or directory: 'C:\\Users\\shaar\\PycharmProjects\\FinalProjectCyber\\assets\\levels\\level1.json'. Using DEFAULT_LEVEL.
+2026-03-03 00:06:32,267 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 00:06:36,722 [INFO] Client connected: 127.0.0.1:59129 name=local role=controller
+2026-03-03 00:07:06,053 [INFO] Client disconnected (127.0.0.1:59129): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 00:07:09,565 [INFO] Shutting down...
+2026-03-03 14:33:20,931 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 14:33:20,933 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 14:33:20,934 [INFO] LOADED LEVEL name=level1_logic_v1 solids=22 objects=4
+2026-03-03 14:33:20,940 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 14:33:27,170 [INFO] Client connected: 127.0.0.1:62268 name=local role=controller
+2026-03-03 14:33:32,177 [INFO] Client disconnected (127.0.0.1:62268): timed out
+2026-03-03 14:34:19,839 [INFO] Shutting down...
+2026-03-03 14:42:26,123 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 14:42:26,124 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 14:42:26,125 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 14:42:26,127 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 14:42:29,015 [INFO] Client connected: 127.0.0.1:52430 name=local role=controller
+2026-03-03 14:42:32,148 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 14:42:32,149 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 14:42:32,150 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 14:43:42,776 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 14:43:42,777 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 14:43:42,778 [INFO] LOADED LEVEL name=level2 solids=23 objects=4
+2026-03-03 14:45:33,892 [INFO] Client disconnected (127.0.0.1:52430): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 14:45:40,754 [INFO] Shutting down...
+2026-03-03 14:45:45,093 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 14:45:45,094 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 14:45:45,095 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 14:45:45,099 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 14:45:48,653 [INFO] Client connected: 127.0.0.1:57210 name=local role=controller
+2026-03-03 14:45:51,369 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 14:45:51,369 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level3.json (exists=True)
+2026-03-03 14:45:51,370 [INFO] LOADED LEVEL name=level3_tower_swing_v1 solids=21 objects=4
+2026-03-03 14:46:00,038 [INFO] Client disconnected (127.0.0.1:57210): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 15:01:35,569 [INFO] Shutting down...
+2026-03-03 15:01:40,564 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:01:40,564 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:01:40,565 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 15:01:40,568 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:01:43,251 [INFO] Client connected: 127.0.0.1:49467 name=local role=controller
+2026-03-03 15:01:46,576 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:01:46,577 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 15:01:46,578 [INFO] LOADED LEVEL name=level2 solids=17 objects=4
+2026-03-03 15:02:19,404 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:02:19,405 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 15:02:19,406 [INFO] LOADED LEVEL name=level2 solids=17 objects=4
+2026-03-03 15:02:37,258 [INFO] Client disconnected (127.0.0.1:49467): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 15:05:22,548 [INFO] Shutting down...
+2026-03-03 15:05:26,908 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:05:26,908 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:05:26,909 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 15:05:26,911 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:05:31,933 [INFO] Client connected: 127.0.0.1:59634 name=local role=controller
+2026-03-03 15:05:36,162 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:05:36,163 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 15:05:36,164 [INFO] LOADED LEVEL name=level2 solids=17 objects=4
+2026-03-03 15:06:15,027 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:06:15,027 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:06:15,028 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 15:06:27,641 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:06:27,642 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level3.json (exists=True)
+2026-03-03 15:06:27,642 [INFO] LOADED LEVEL name=level3 solids=17 objects=4
+2026-03-03 15:06:51,431 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:06:51,432 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 15:06:51,432 [INFO] LOADED LEVEL name=level2 solids=17 objects=4
+2026-03-03 15:07:01,046 [INFO] Client disconnected (127.0.0.1:59634): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 15:07:53,213 [INFO] Shutting down...
+2026-03-03 15:07:55,655 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:07:55,655 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:07:55,656 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 15:07:55,658 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:08:08,408 [INFO] Shutting down...
+2026-03-03 15:08:10,527 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:08:10,528 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:08:10,528 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 15:08:10,530 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:08:23,526 [INFO] Shutting down...
+2026-03-03 15:08:32,210 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:08:32,210 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:08:32,210 [INFO] LOADED LEVEL name=level1 solids=22 objects=4
+2026-03-03 15:08:32,212 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:08:43,519 [INFO] Shutting down...
+2026-03-03 15:09:08,715 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:09:08,716 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:09:08,718 [INFO] LOADED LEVEL name=level1_tutorial_movingbridge_v1 solids=17 objects=4
+2026-03-03 15:09:08,721 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:09:11,824 [INFO] Client connected: 127.0.0.1:65051 name=local role=controller
+2026-03-03 15:09:14,216 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:09:14,216 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:09:14,217 [INFO] LOADED LEVEL name=level1_tutorial_movingbridge_v1 solids=17 objects=4
+2026-03-03 15:09:43,228 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:09:43,229 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:09:43,232 [INFO] LOADED LEVEL name=level1_tutorial_movingbridge_v1 solids=17 objects=4
+2026-03-03 15:11:36,481 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:11:36,483 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:11:36,485 [INFO] LOADED LEVEL name=level1_tutorial_movingbridge_v1 solids=17 objects=4
+2026-03-03 15:11:40,128 [INFO] Client disconnected (127.0.0.1:65051): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 15:11:41,428 [INFO] Shutting down...
+2026-03-03 15:23:06,068 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:23:06,069 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:23:06,069 [INFO] LOADED LEVEL name=level1_tutorial_movingbridge_v1 solids=17 objects=4
+2026-03-03 15:23:06,073 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:23:11,055 [INFO] Client connected: 127.0.0.1:59543 name=local role=controller
+2026-03-03 15:23:15,191 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:23:15,192 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 15:23:15,192 [INFO] LOADED LEVEL name=level2_bridge_tunnels_fixed_v2 solids=19 objects=4
+2026-03-03 15:24:15,206 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:24:15,206 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level3.json (exists=True)
+2026-03-03 15:24:15,207 [INFO] LOADED LEVEL name=level3_elevator_swing_fixed_v2 solids=15 objects=4
+2026-03-03 15:25:36,626 [INFO] Client disconnected (127.0.0.1:59543): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 15:25:43,556 [INFO] Shutting down...
+2026-03-03 15:32:47,474 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:32:47,474 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:32:47,475 [INFO] LOADED LEVEL name=level1_tutorial_movingbridge_v1 solids=17 objects=4
+2026-03-03 15:32:47,476 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:32:50,255 [INFO] Client connected: 127.0.0.1:51635 name=local role=controller
+2026-03-03 15:32:52,644 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:32:52,644 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:32:52,645 [INFO] LOADED LEVEL name=level1_tutorial_movingbridge_v1 solids=17 objects=4
+2026-03-03 15:33:58,992 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:33:58,992 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 15:33:58,993 [INFO] LOADED LEVEL name=level2_bridge_tunnels_fixed_v2 solids=19 objects=4
+2026-03-03 15:34:24,757 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:34:24,758 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level3.json (exists=True)
+2026-03-03 15:34:24,759 [INFO] LOADED LEVEL name=level3_elevator_swing_fixed_v2 solids=15 objects=4
+2026-03-03 15:35:11,673 [INFO] Client disconnected (127.0.0.1:51635): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 15:47:30,781 [INFO] Shutting down...
+2026-03-03 15:59:12,974 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 15:59:12,975 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 15:59:12,975 [INFO] LOADED LEVEL name=level1_tutorial_bridge_v2 solids=19 objects=4
+2026-03-03 15:59:12,976 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 15:59:15,474 [INFO] Client connected: 127.0.0.1:50362 name=local role=controller
+2026-03-03 15:59:20,485 [INFO] Client disconnected (127.0.0.1:50362): timed out
+2026-03-03 16:01:08,579 [INFO] Shutting down...
+2026-03-03 16:01:14,821 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:01:14,821 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:01:14,822 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:01:14,823 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 16:01:17,289 [INFO] Client connected: 127.0.0.1:53692 name=local role=controller
+2026-03-03 16:01:20,621 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:01:20,622 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:01:20,623 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:04:01,639 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:04:01,640 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 16:04:01,641 [INFO] LOADED LEVEL name=level2 solids=22 objects=4
+2026-03-03 16:05:26,360 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:05:26,360 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level3.json (exists=True)
+2026-03-03 16:05:26,361 [INFO] LOADED LEVEL name=level3 solids=19 objects=4
+2026-03-03 16:05:31,258 [INFO] Client disconnected (127.0.0.1:53692): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 16:05:34,069 [INFO] Shutting down...
+2026-03-03 16:13:31,294 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:13:31,295 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:13:31,295 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:13:31,296 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 16:13:34,151 [INFO] Client connected: 127.0.0.1:53365 name=local role=controller
+2026-03-03 16:13:39,163 [INFO] Client disconnected (127.0.0.1:53365): timed out
+2026-03-03 16:13:52,661 [INFO] Shutting down...
+2026-03-03 16:14:00,181 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:14:00,181 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:14:00,182 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:14:00,183 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 16:14:02,324 [INFO] Client connected: 127.0.0.1:58171 name=local role=controller
+2026-03-03 16:14:07,329 [INFO] Client disconnected (127.0.0.1:58171): timed out
+2026-03-03 16:14:25,515 [INFO] Shutting down...
+2026-03-03 16:14:27,950 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:14:27,950 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:14:27,950 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:14:27,951 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 16:14:30,733 [INFO] Client connected: 127.0.0.1:58173 name=local role=controller
+2026-03-03 16:14:35,747 [INFO] Client disconnected (127.0.0.1:58173): timed out
+2026-03-03 16:15:30,131 [INFO] Client connected: 127.0.0.1:59258 name=local role=controller
+2026-03-03 16:15:33,302 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:15:33,303 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:15:33,303 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:15:40,056 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:15:40,056 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level6.json (exists=True)
+2026-03-03 16:15:40,057 [INFO] LOADED LEVEL name=level6 solids=15 objects=4
+2026-03-03 16:16:40,728 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:16:40,728 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level5.json (exists=True)
+2026-03-03 16:16:40,729 [INFO] LOADED LEVEL name=level5 solids=12 objects=4
+2026-03-03 16:16:48,576 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:16:48,577 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level4.json (exists=True)
+2026-03-03 16:16:48,577 [INFO] LOADED LEVEL name=level4 solids=13 objects=4
+2026-03-03 16:17:00,050 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:17:00,050 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level3.json (exists=True)
+2026-03-03 16:17:00,051 [INFO] LOADED LEVEL name=level3 solids=19 objects=4
+2026-03-03 16:17:06,385 [INFO] Client disconnected (127.0.0.1:59258): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 16:17:35,590 [INFO] Shutting down...
+2026-03-03 16:39:16,126 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:39:16,126 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:39:16,126 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:39:16,127 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 16:39:19,152 [INFO] Client connected: 127.0.0.1:61317 name=local role=controller
+2026-03-03 16:39:24,155 [INFO] Client disconnected (127.0.0.1:61317): timed out
+2026-03-03 16:40:27,975 [INFO] Shutting down...
+2026-03-03 16:40:50,894 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:40:50,894 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:40:50,894 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:40:50,895 [INFO] Server listening on 0.0.0.0:5555
+2026-03-03 16:40:54,492 [INFO] Client connected: 127.0.0.1:61330 name=local role=controller
+2026-03-03 16:40:58,110 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:40:58,111 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level1.json (exists=True)
+2026-03-03 16:40:58,111 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-03 16:41:01,839 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:41:01,840 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level2.json (exists=True)
+2026-03-03 16:41:01,840 [INFO] LOADED LEVEL name=level2 solids=22 objects=4
+2026-03-03 16:41:05,282 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:41:05,282 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level3.json (exists=True)
+2026-03-03 16:41:05,282 [INFO] LOADED LEVEL name=level3 solids=19 objects=4
+2026-03-03 16:41:08,780 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:41:08,781 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level4.json (exists=True)
+2026-03-03 16:41:08,781 [INFO] LOADED LEVEL name=level4 solids=13 objects=4
+2026-03-03 16:41:12,331 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:41:12,331 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level5.json (exists=True)
+2026-03-03 16:41:12,332 [INFO] LOADED LEVEL name=level5 solids=12 objects=4
+2026-03-03 16:41:15,991 [INFO] Project root=C:\Users\shaar\PycharmProjects\FinalProjectCyber
+2026-03-03 16:41:15,992 [INFO] Loading level from: C:\Users\shaar\PycharmProjects\FinalProjectCyber\assets\levels\level6.json (exists=True)
+2026-03-03 16:41:15,992 [INFO] LOADED LEVEL name=level6 solids=15 objects=4
+2026-03-03 16:41:29,853 [INFO] Client disconnected (127.0.0.1:61330): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-03 16:42:02,374 [INFO] Shutting down...
+2026-03-13 19:03:34,714 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-03-13 19:03:34,714 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-03-13 19:03:34,714 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-03-13 19:03:34,715 [INFO] Server listening on 0.0.0.0:5555
+2026-03-13 19:03:41,178 [INFO] Shutting down...
+2026-04-10 10:09:59,000 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-10 10:09:59,000 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-10 10:09:59,000 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-10 10:09:59,001 [INFO] Server listening on 0.0.0.0:5555
+2026-04-10 10:10:07,674 [INFO] Shutting down...
+2026-04-10 10:27:22,332 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-10 10:27:22,332 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-10 10:27:22,332 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-10 10:27:22,332 [INFO] Server listening on 0.0.0.0:5555
+2026-04-10 10:27:29,908 [INFO] Shutting down...
+2026-04-10 10:44:27,961 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-10 10:44:27,961 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-10 10:44:27,961 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-10 10:44:27,961 [INFO] Server listening on 0.0.0.0:5555
+2026-04-10 10:44:31,874 [INFO] Client connected: 127.0.0.1:50598 name=local role=controller
+2026-04-10 10:44:36,874 [INFO] Client disconnected (127.0.0.1:50598): timed out
+2026-04-10 15:49:27,479 [INFO] Shutting down...
+2026-04-10 19:54:11,507 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-10 19:54:11,507 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-10 19:54:11,507 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-10 19:54:11,507 [INFO] Server listening on 0.0.0.0:5555
+2026-04-10 19:54:13,746 [INFO] Client connected: 127.0.0.1:50891 name=local role=controller
+2026-04-10 19:54:18,747 [INFO] Client disconnected (127.0.0.1:50891): timed out
+2026-04-10 19:54:49,198 [INFO] Shutting down...
+2026-04-10 19:55:04,393 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-10 19:55:04,393 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-10 19:55:04,393 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-10 19:55:04,393 [INFO] Server listening on 0.0.0.0:5555
+2026-04-10 19:55:06,257 [INFO] Client connected: 127.0.0.1:50895 name=local role=controller
+2026-04-10 19:55:11,258 [INFO] Client disconnected (127.0.0.1:50895): timed out
+2026-04-10 19:55:24,560 [INFO] Shutting down...
+2026-04-11 15:55:13,056 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 15:55:13,056 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 15:55:13,056 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 15:55:13,056 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 15:55:13,791 [INFO] Shutting down...
+2026-04-11 15:55:15,159 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 15:55:15,159 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 15:55:15,159 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 15:55:15,159 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 15:55:17,223 [INFO] Client connected: 127.0.0.1:51914 name=local role=controller
+2026-04-11 15:55:20,653 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 15:55:20,653 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 15:55:20,653 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 15:55:30,080 [INFO] Client disconnected (127.0.0.1:51914): socket closed
+2026-04-11 15:59:03,146 [INFO] Shutting down...
+2026-04-11 15:59:06,204 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 15:59:06,204 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 15:59:06,204 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 15:59:06,204 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 15:59:08,072 [INFO] Client connected: 127.0.0.1:51998 name=local role=controller
+2026-04-11 15:59:11,045 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 15:59:11,046 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 15:59:11,046 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 15:59:14,946 [INFO] Client disconnected (127.0.0.1:51998): socket closed
+2026-04-11 15:59:58,323 [INFO] Shutting down...
+2026-04-11 16:01:49,595 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:01:49,595 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:01:49,595 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:01:49,595 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:01:51,564 [INFO] Client connected: 127.0.0.1:52031 name=local role=controller
+2026-04-11 16:01:54,651 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:01:54,651 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:01:54,651 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:01:56,924 [INFO] Client disconnected (127.0.0.1:52031): socket closed
+2026-04-11 16:02:00,061 [INFO] Shutting down...
+2026-04-11 16:03:00,030 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:03:00,030 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:03:00,030 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:03:00,030 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:03:02,521 [INFO] Client connected: 127.0.0.1:52041 name=local role=controller
+2026-04-11 16:03:07,522 [INFO] Client disconnected (127.0.0.1:52041): timed out
+2026-04-11 16:03:19,347 [INFO] Shutting down...
+2026-04-11 16:03:22,184 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:03:22,184 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:03:22,184 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:03:22,184 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:03:23,815 [INFO] Client connected: 127.0.0.1:52043 name=local role=controller
+2026-04-11 16:03:27,618 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:03:27,618 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:03:27,618 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:03:38,913 [INFO] Client disconnected (127.0.0.1:52043): socket closed
+2026-04-11 16:03:41,983 [INFO] Shutting down...
+2026-04-11 16:03:44,837 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:03:44,838 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:03:44,838 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:03:44,838 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:03:46,499 [INFO] Client connected: 127.0.0.1:52044 name=local role=controller
+2026-04-11 16:03:51,500 [INFO] Client disconnected (127.0.0.1:52044): timed out
+2026-04-11 16:05:43,605 [INFO] Shutting down...
+2026-04-11 16:12:31,651 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:12:31,651 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:12:31,651 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:12:31,651 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:12:33,914 [INFO] Client connected: 127.0.0.1:52160 name=local role=controller
+2026-04-11 16:12:37,318 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:12:37,318 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:12:37,318 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:12:41,165 [INFO] Client disconnected (127.0.0.1:52160): socket closed
+2026-04-11 16:12:47,611 [INFO] Shutting down...
+2026-04-11 16:24:30,939 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:24:30,939 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:24:30,939 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:24:30,939 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:24:32,966 [INFO] Client connected: 127.0.0.1:52284 name=local role=controller
+2026-04-11 16:24:35,655 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:24:35,655 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:24:35,656 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:24:37,478 [INFO] Client disconnected (127.0.0.1:52284): socket closed
+2026-04-11 16:27:14,482 [INFO] Shutting down...
+2026-04-11 16:27:22,768 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:27:22,768 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:27:22,768 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:27:22,768 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:27:24,560 [INFO] Client connected: 127.0.0.1:52317 name=local role=controller
+2026-04-11 16:27:28,062 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:27:28,062 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:27:28,062 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:27:50,339 [INFO] Client disconnected (127.0.0.1:52317): socket closed
+2026-04-11 16:27:56,640 [INFO] Shutting down...
+2026-04-11 16:50:51,035 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:50:51,035 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:50:51,035 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:50:51,036 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:50:52,628 [INFO] Client connected: 127.0.0.1:52502 name=local role=controller
+2026-04-11 16:50:55,741 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:50:55,741 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:50:55,742 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:51:35,103 [INFO] Client disconnected (127.0.0.1:52502): socket closed
+2026-04-11 16:53:11,322 [INFO] Shutting down...
+2026-04-11 16:56:59,716 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-11 16:56:59,716 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-11 16:56:59,716 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-11 16:56:59,716 [INFO] Server listening on 0.0.0.0:5555
+2026-04-11 16:57:06,522 [INFO] Client connected: 127.0.0.1:52574 name=local role=controller
+2026-04-11 16:57:11,523 [INFO] Client disconnected (127.0.0.1:52574): timed out
+2026-04-11 17:03:17,297 [INFO] Shutting down...
+2026-04-30 14:48:05,786 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-30 14:48:05,786 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-30 14:48:05,786 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-30 14:48:05,786 [INFO] Server listening on 0.0.0.0:5555
+2026-04-30 14:48:07,375 [INFO] Client connected: 127.0.0.1:49329 name=local role=controller
+2026-04-30 14:48:12,079 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-04-30 14:48:12,080 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-04-30 14:48:12,080 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-04-30 14:48:41,003 [INFO] Client disconnected (127.0.0.1:49329): socket closed
+2026-04-30 14:51:09,506 [INFO] Shutting down...
+2026-05-15 12:57:51,722 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 12:57:51,722 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 12:57:51,722 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 12:57:51,722 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 12:57:53,431 [INFO] Client connected: 127.0.0.1:63017 name=local role=controller
+2026-05-15 12:57:57,167 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 12:57:57,168 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 12:57:57,168 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 12:58:12,998 [INFO] Client disconnected (127.0.0.1:63017): socket closed
+2026-05-15 12:58:49,385 [INFO] Shutting down...
+2026-05-15 13:12:24,920 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:12:24,920 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:12:24,920 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:12:24,920 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 13:12:27,134 [INFO] Client connected: 127.0.0.1:63155 name=local role=controller
+2026-05-15 13:12:29,978 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:12:29,978 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:12:29,978 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:13:36,433 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:13:36,434 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level2.json (exists=True)
+2026-05-15 13:13:36,434 [INFO] LOADED LEVEL name=level2 solids=22 objects=4
+2026-05-15 13:14:05,137 [INFO] Client disconnected (127.0.0.1:63155): socket closed
+2026-05-15 13:15:04,604 [INFO] Shutting down...
+2026-05-15 13:26:02,745 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:26:02,745 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:26:02,745 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:26:02,745 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 13:26:04,540 [INFO] Client connected: 127.0.0.1:63254 name=local role=controller
+2026-05-15 13:26:07,240 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:26:07,241 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:26:07,241 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:27:32,530 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:27:32,531 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level2.json (exists=True)
+2026-05-15 13:27:32,531 [INFO] LOADED LEVEL name=level2 solids=22 objects=4
+2026-05-15 13:27:37,832 [INFO] Client disconnected (127.0.0.1:63254): socket closed
+2026-05-15 13:27:53,903 [INFO] Shutting down...
+2026-05-15 13:27:56,592 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:27:56,592 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:27:56,592 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:27:56,593 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 13:27:58,812 [INFO] Client connected: 127.0.0.1:63255 name=local role=controller
+2026-05-15 13:28:01,302 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:28:01,302 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:28:01,302 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:28:05,908 [INFO] Client disconnected (127.0.0.1:63255): socket closed
+2026-05-15 13:34:27,050 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:34:27,050 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:34:27,050 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:34:27,050 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 13:34:28,880 [INFO] Client connected: 127.0.0.1:63288 name=local role=controller
+2026-05-15 13:34:31,451 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:34:31,452 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:34:31,452 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:34:39,894 [INFO] Client disconnected (127.0.0.1:63288): socket closed
+2026-05-15 13:35:24,437 [INFO] Shutting down...
+2026-05-15 13:35:26,808 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:35:26,808 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:35:26,808 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:35:26,809 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 13:35:28,389 [INFO] Client connected: 127.0.0.1:63292 name=local role=controller
+2026-05-15 13:35:33,130 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:35:33,130 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level4.json (exists=True)
+2026-05-15 13:35:33,131 [INFO] LOADED LEVEL name=level4 solids=13 objects=4
+2026-05-15 13:36:07,090 [INFO] Client disconnected (127.0.0.1:63292): socket closed
+2026-05-15 13:54:31,635 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:54:31,636 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:54:31,636 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:54:31,636 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 13:54:33,244 [INFO] Client connected: 127.0.0.1:63387 name=local role=controller
+2026-05-15 13:54:38,979 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:54:38,979 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level3.json (exists=True)
+2026-05-15 13:54:38,980 [INFO] LOADED LEVEL name=level3 solids=19 objects=4
+2026-05-15 13:54:46,559 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:54:46,559 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level4.json (exists=True)
+2026-05-15 13:54:46,559 [INFO] LOADED LEVEL name=level4 solids=13 objects=4
+2026-05-15 13:54:55,094 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:54:55,094 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level5.json (exists=True)
+2026-05-15 13:54:55,094 [INFO] LOADED LEVEL name=level5 solids=12 objects=4
+2026-05-15 13:54:58,995 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:54:58,995 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level6.json (exists=True)
+2026-05-15 13:54:58,995 [INFO] LOADED LEVEL name=level6 solids=15 objects=4
+2026-05-15 13:55:12,916 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:55:12,917 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:55:12,917 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:55:24,350 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 13:55:24,350 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 13:55:24,350 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 13:55:27,191 [INFO] Client disconnected (127.0.0.1:63387): socket closed
+2026-05-15 13:55:32,131 [INFO] Shutting down...
+2026-05-15 14:07:39,230 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:07:39,231 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 14:07:39,231 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 14:07:39,231 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 14:07:41,106 [INFO] Client connected: 127.0.0.1:63473 name=local role=controller
+2026-05-15 14:07:46,152 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:07:46,152 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 14:07:46,152 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 14:10:40,927 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:10:40,928 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level2.json (exists=True)
+2026-05-15 14:10:40,929 [INFO] LOADED LEVEL name=level2 solids=22 objects=4
+2026-05-15 14:11:02,244 [INFO] Client disconnected (127.0.0.1:63473): socket closed
+2026-05-15 14:16:14,538 [INFO] Shutting down...
+2026-05-15 14:18:23,925 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:18:23,925 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 14:18:23,926 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 14:18:23,926 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 14:18:25,719 [INFO] Client connected: 127.0.0.1:63542 name=local role=controller
+2026-05-15 14:18:28,261 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:18:28,261 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 14:18:28,262 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 14:18:46,828 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:18:46,828 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level2.json (exists=True)
+2026-05-15 14:18:46,829 [INFO] LOADED LEVEL name=level2 solids=22 objects=4
+2026-05-15 14:19:02,737 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:19:02,737 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level3.json (exists=True)
+2026-05-15 14:19:02,737 [INFO] LOADED LEVEL name=level3 solids=19 objects=4
+2026-05-15 14:19:45,953 [INFO] Client disconnected (127.0.0.1:63542): socket closed
+2026-05-15 14:27:02,909 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:27:02,909 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 14:27:02,909 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 14:27:02,909 [INFO] Server listening on 0.0.0.0:5555
+2026-05-15 14:27:04,638 [INFO] Client connected: 127.0.0.1:63617 name=local role=controller
+2026-05-15 14:27:13,260 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:27:13,261 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level1.json (exists=True)
+2026-05-15 14:27:13,261 [INFO] LOADED LEVEL name=level1 solids=19 objects=4
+2026-05-15 14:27:53,952 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:27:53,953 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level3.json (exists=True)
+2026-05-15 14:27:53,953 [INFO] LOADED LEVEL name=level3 solids=19 objects=4
+2026-05-15 14:27:57,676 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:27:57,677 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level4.json (exists=True)
+2026-05-15 14:27:57,677 [INFO] LOADED LEVEL name=level4 solids=13 objects=4
+2026-05-15 14:28:02,425 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:28:02,426 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level5.json (exists=True)
+2026-05-15 14:28:02,426 [INFO] LOADED LEVEL name=level5 solids=12 objects=4
+2026-05-15 14:28:04,925 [INFO] Project root=/Users/tomershaar/Downloads/FinalProjectCyber
+2026-05-15 14:28:04,926 [INFO] Loading level from: /Users/tomershaar/Downloads/FinalProjectCyber/assets/levels/level6.json (exists=True)
+2026-05-15 14:28:04,926 [INFO] LOADED LEVEL name=level6 solids=15 objects=4
+2026-05-15 14:28:17,018 [INFO] Client disconnected (127.0.0.1:63617): socket closed
+2026-05-15 14:28:47,259 [INFO] Shutting down...
